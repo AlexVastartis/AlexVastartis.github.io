@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-26T21:32:27.921Z",
+  "generatedAt": "2026-09-27T12:04:04.413Z",
   "model": "percentile-trimmed-mean",
   "modelBlurb": "Rank each of the ten stats within Division I, drop each program’s single best and single worst percentile, average the other eight.",
   "trendRecentFraction": 0.2,
@@ -37,15 +37,15 @@
       "Kentucky",
       "North Carolina",
       "Duke",
-      "UCLA",
-      "Kansas"
+      "Kansas",
+      "UCLA"
     ],
-    "rating": 99.18150684931504,
+    "rating": 99.13356164383559,
     "pct": {
       "weeksApPoll": 99.31506849315068,
       "weeksApTop10": 99.31506849315068,
-      "consensusAA": 99.31506849315069,
-      "unanimousAA": 98.43835616438358,
+      "consensusAA": 98.93150684931507,
+      "unanimousAA": 98.43835616438356,
       "nationalTitles": 99.0958904109589,
       "conferenceTitles": 98.57534246575342,
       "nflDraftPicks": 99.31506849315068,
@@ -56,7 +56,7 @@
     "stats": {
       "weeksApPoll": 905.8,
       "weeksApTop10": 667.2,
-      "consensusAA": 19.8,
+      "consensusAA": 26.6,
       "unanimousAA": 4.6,
       "nationalTitles": 6.8,
       "conferenceTitles": 43.4,
@@ -67,16 +67,16 @@
     },
     "critScore": {
       "perception": 99.31506849315068,
-      "allAmericans": 98.87671232876713,
+      "allAmericans": 98.68493150684932,
       "championships": 98.83561643835617,
       "nflDraft": 99.31506849315068,
       "wins": 99.26027397260273
     },
     "trimmedLow": "unanimousAA",
-    "trimmedHigh": "consensusAA"
+    "trimmedHigh": "firstRoundPicks"
   },
   "granular": {
-    "allAmericans": "per-player list for 97/365 programs; the rest (no consensus selections) sit at zero.",
+    "allAmericans": "per-player list for 119/365 programs; the rest (no consensus selections) sit at zero.",
     "nationalTitles": "per-year, one row per selector (data/staging/_staging_championships.csv)",
     "conferenceTitles": "per-year for 331/365 programs (_staging_conference_titles.csv); the rest use a summary total"
   },
@@ -91,24 +91,24 @@
   ],
   "tierBoundaries": [
     5,
-    15,
-    40,
-    67,
-    103
+    29,
+    59,
+    80,
+    111
   ],
   "tierGaps": [
-    1.8664383561643803,
-    1.1643835616438452,
-    0.3253424657534083,
-    0.3938356164383521,
-    1.4041095890410915
+    1.900684931506845,
+    2.037671232876704,
+    0.9589041095890138,
+    1.2671232876712253,
+    0.9417808219178028
   ],
   "tierRatingThresholds": [
-    98.05650684931507,
-    93.32191780821918,
-    82.76541095890411,
-    72.52568493150685,
-    61.849315068493155
+    97.9708904109589,
+    87.30308219178082,
+    77.1917808219178,
+    68.71575342465752,
+    59.80308219178083
   ],
   "tierMinRating": 60,
   "tierMaxSpan": 12,
@@ -126,10 +126,10 @@
       "max": 763
     },
     "consensusAA": {
-      "mean": 1.0767123287671232,
-      "stddev": 2.9515967607031235,
+      "mean": 1.9397260273972603,
+      "stddev": 4.727266861489155,
       "min": 0,
-      "max": 25
+      "max": 32
     },
     "unanimousAA": {
       "mean": 0.19452054794520549,
@@ -182,10 +182,10 @@
       "max": 6.505859991597061
     },
     "allAmericans": {
-      "mean": -1.3991851817193755e-17,
-      "stddev": 0.9543788817000165,
-      "min": -0.30407731327586746,
-      "max": 10.186423421014801
+      "mean": 3.5131714888823444e-17,
+      "stddev": 0.9110517751830395,
+      "min": -0.3268460083862842,
+      "max": 8.572892937197892
     },
     "championships": {
       "mean": 3.406711746795001e-17,
@@ -208,8 +208,1470 @@
   },
   "overall": {
     "mean": 0,
-    "stddev": 1.0000000000000004,
-    "min": -1.1893164115359334,
-    "max": 2.3734646786179137
+    "stddev": 0.9999999999999998,
+    "min": -1.1967585696996712,
+    "max": 2.3575391857107877
+  },
+  "previous": {
+    "Abilene Christian": {
+      "ratingRank": 309,
+      "rating": 31.455479452054792
+    },
+    "Air Force": {
+      "ratingRank": 261,
+      "rating": 34.554794520547944
+    },
+    "Akron": {
+      "ratingRank": 182,
+      "rating": 43.25342465753425
+    },
+    "Alabama": {
+      "ratingRank": 42,
+      "rating": 81.81506849315069
+    },
+    "Alabama A&M": {
+      "ratingRank": 344,
+      "rating": 27.96232876712329
+    },
+    "Alabama State": {
+      "ratingRank": 270,
+      "rating": 33.81849315068493
+    },
+    "Albany": {
+      "ratingRank": 310,
+      "rating": 31.386986301369866
+    },
+    "Alcorn State": {
+      "ratingRank": 266,
+      "rating": 34.10958904109589
+    },
+    "American": {
+      "ratingRank": 219,
+      "rating": 37.671232876712324
+    },
+    "Appalachian State": {
+      "ratingRank": 220,
+      "rating": 37.63698630136986
+    },
+    "Arizona": {
+      "ratingRank": 7,
+      "rating": 96.48972602739725
+    },
+    "Arizona State": {
+      "ratingRank": 99,
+      "rating": 63.85273972602741
+    },
+    "Arkansas": {
+      "ratingRank": 23,
+      "rating": 91.47260273972601
+    },
+    "Arkansas State": {
+      "ratingRank": 202,
+      "rating": 39.38356164383561
+    },
+    "Arkansas-Pine Bluff": {
+      "ratingRank": 357,
+      "rating": 26.48972602739726
+    },
+    "Army": {
+      "ratingRank": 212,
+      "rating": 38.321917808219176
+    },
+    "Auburn": {
+      "ratingRank": 75,
+      "rating": 70.1541095890411
+    },
+    "Austin Peay": {
+      "ratingRank": 168,
+      "rating": 45.54794520547945
+    },
+    "BYU": {
+      "ratingRank": 41,
+      "rating": 82.60273972602741
+    },
+    "Ball State": {
+      "ratingRank": 156,
+      "rating": 47.22602739726028
+    },
+    "Baylor": {
+      "ratingRank": 70,
+      "rating": 71.33561643835615
+    },
+    "Bellarmine": {
+      "ratingRank": 354,
+      "rating": 26.83219178082192
+    },
+    "Belmont": {
+      "ratingRank": 193,
+      "rating": 40.87328767123288
+    },
+    "Bethune-Cookman": {
+      "ratingRank": 321,
+      "rating": 30.29109589041096
+    },
+    "Binghamton": {
+      "ratingRank": 347,
+      "rating": 27.671232876712327
+    },
+    "Boise State": {
+      "ratingRank": 180,
+      "rating": 43.458904109589035
+    },
+    "Boston College": {
+      "ratingRank": 116,
+      "rating": 56.33561643835617
+    },
+    "Boston University": {
+      "ratingRank": 171,
+      "rating": 44.880136986301366
+    },
+    "Bowling Green": {
+      "ratingRank": 123,
+      "rating": 54.82876712328766
+    },
+    "Bradley": {
+      "ratingRank": 61,
+      "rating": 75.82191780821917
+    },
+    "Brown": {
+      "ratingRank": 237,
+      "rating": 36.23287671232877
+    },
+    "Bryant": {
+      "ratingRank": 335,
+      "rating": 28.98972602739726
+    },
+    "Bucknell": {
+      "ratingRank": 158,
+      "rating": 47.12328767123288
+    },
+    "Buffalo": {
+      "ratingRank": 206,
+      "rating": 39.17808219178082
+    },
+    "Butler": {
+      "ratingRank": 72,
+      "rating": 70.61643835616438
+    },
+    "Cal Poly": {
+      "ratingRank": 343,
+      "rating": 28.184931506849313
+    },
+    "Cal State Bakersfield": {
+      "ratingRank": 338,
+      "rating": 28.595890410958905
+    },
+    "Cal State Fullerton": {
+      "ratingRank": 246,
+      "rating": 35.41095890410959
+    },
+    "Cal State Northridge": {
+      "ratingRank": 316,
+      "rating": 30.82191780821918
+    },
+    "California": {
+      "ratingRank": 44,
+      "rating": 81.18150684931507
+    },
+    "California Baptist": {
+      "ratingRank": 312,
+      "rating": 31.147260273972602
+    },
+    "Campbell": {
+      "ratingRank": 323,
+      "rating": 30.171232876712327
+    },
+    "Canisius": {
+      "ratingRank": 139,
+      "rating": 51.50684931506849
+    },
+    "Central Arkansas": {
+      "ratingRank": 350,
+      "rating": 27.345890410958905
+    },
+    "Central Connecticut": {
+      "ratingRank": 288,
+      "rating": 32.63698630136986
+    },
+    "Central Michigan": {
+      "ratingRank": 210,
+      "rating": 38.51027397260274
+    },
+    "Charleston": {
+      "ratingRank": 154,
+      "rating": 47.5513698630137
+    },
+    "Charleston Southern": {
+      "ratingRank": 287,
+      "rating": 32.671232876712324
+    },
+    "Charlotte": {
+      "ratingRank": 141,
+      "rating": 50.736301369863014
+    },
+    "Chattanooga": {
+      "ratingRank": 137,
+      "rating": 51.64383561643835
+    },
+    "Chicago State": {
+      "ratingRank": 345,
+      "rating": 27.96232876712329
+    },
+    "Cincinnati": {
+      "ratingRank": 10,
+      "rating": 95.7705479452055
+    },
+    "Clemson": {
+      "ratingRank": 125,
+      "rating": 54.640410958904106
+    },
+    "Cleveland State": {
+      "ratingRank": 176,
+      "rating": 43.73287671232877
+    },
+    "Coastal Carolina": {
+      "ratingRank": 239,
+      "rating": 35.92465753424658
+    },
+    "Colgate": {
+      "ratingRank": 203,
+      "rating": 39.36643835616438
+    },
+    "Colorado": {
+      "ratingRank": 90,
+      "rating": 66.06164383561644
+    },
+    "Colorado State": {
+      "ratingRank": 149,
+      "rating": 48.458904109589035
+    },
+    "Columbia": {
+      "ratingRank": 94,
+      "rating": 64.91438356164383
+    },
+    "Coppin State": {
+      "ratingRank": 277,
+      "rating": 33.32191780821918
+    },
+    "Cornell": {
+      "ratingRank": 162,
+      "rating": 46.386986301369866
+    },
+    "Creighton": {
+      "ratingRank": 47,
+      "rating": 79.86301369863014
+    },
+    "Dartmouth": {
+      "ratingRank": 126,
+      "rating": 54.50342465753425
+    },
+    "Davidson": {
+      "ratingRank": 81,
+      "rating": 68.88698630136986
+    },
+    "Dayton": {
+      "ratingRank": 55,
+      "rating": 77.79109589041096
+    },
+    "DePaul": {
+      "ratingRank": 50,
+      "rating": 79.43493150684932
+    },
+    "Delaware": {
+      "ratingRank": 228,
+      "rating": 36.90068493150685
+    },
+    "Delaware State": {
+      "ratingRank": 305,
+      "rating": 31.746575342465757
+    },
+    "Denver": {
+      "ratingRank": 251,
+      "rating": 35.0513698630137
+    },
+    "Detroit Mercy": {
+      "ratingRank": 118,
+      "rating": 55.61643835616439
+    },
+    "Drake": {
+      "ratingRank": 111,
+      "rating": 58.68150684931507
+    },
+    "Drexel": {
+      "ratingRank": 198,
+      "rating": 40.188356164383556
+    },
+    "Duke": {
+      "ratingRank": 3,
+      "rating": 99.2808219178082
+    },
+    "Duquesne": {
+      "ratingRank": 85,
+      "rating": 67.89383561643837
+    },
+    "East Carolina": {
+      "ratingRank": 294,
+      "rating": 32.27739726027397
+    },
+    "East Tennessee State": {
+      "ratingRank": 132,
+      "rating": 53.664383561643845
+    },
+    "East Texas A&M": {
+      "ratingRank": 365,
+      "rating": 25.70205479452055
+    },
+    "Eastern Illinois": {
+      "ratingRank": 319,
+      "rating": 30.71917808219178
+    },
+    "Eastern Kentucky": {
+      "ratingRank": 179,
+      "rating": 43.51027397260273
+    },
+    "Eastern Michigan": {
+      "ratingRank": 194,
+      "rating": 40.77054794520547
+    },
+    "Eastern Washington": {
+      "ratingRank": 272,
+      "rating": 33.630136986301366
+    },
+    "Elon": {
+      "ratingRank": 331,
+      "rating": 29.33219178082192
+    },
+    "Evansville": {
+      "ratingRank": 208,
+      "rating": 38.5958904109589
+    },
+    "FIU": {
+      "ratingRank": 336,
+      "rating": 28.972602739726028
+    },
+    "Fairfield": {
+      "ratingRank": 247,
+      "rating": 35.34246575342466
+    },
+    "Fairleigh Dickinson": {
+      "ratingRank": 232,
+      "rating": 36.50684931506849
+    },
+    "Florida": {
+      "ratingRank": 36,
+      "rating": 84.1609589041096
+    },
+    "Florida A&M": {
+      "ratingRank": 341,
+      "rating": 28.424657534246574
+    },
+    "Florida Atlantic": {
+      "ratingRank": 174,
+      "rating": 43.98972602739726
+    },
+    "Florida Gulf Coast": {
+      "ratingRank": 221,
+      "rating": 37.363013698630134
+    },
+    "Florida State": {
+      "ratingRank": 98,
+      "rating": 63.97260273972603
+    },
+    "Fordham": {
+      "ratingRank": 140,
+      "rating": 51.47260273972603
+    },
+    "Fresno State": {
+      "ratingRank": 150,
+      "rating": 48.18493150684932
+    },
+    "Furman": {
+      "ratingRank": 142,
+      "rating": 50.53082191780822
+    },
+    "Gardner-Webb": {
+      "ratingRank": 327,
+      "rating": 29.726027397260275
+    },
+    "George Mason": {
+      "ratingRank": 167,
+      "rating": 45.599315068493155
+    },
+    "George Washington": {
+      "ratingRank": 121,
+      "rating": 54.98287671232876
+    },
+    "Georgetown": {
+      "ratingRank": 22,
+      "rating": 91.47260273972603
+    },
+    "Georgia": {
+      "ratingRank": 114,
+      "rating": 57.41438356164383
+    },
+    "Georgia Southern": {
+      "ratingRank": 209,
+      "rating": 38.56164383561644
+    },
+    "Georgia State": {
+      "ratingRank": 260,
+      "rating": 34.64041095890411
+    },
+    "Georgia Tech": {
+      "ratingRank": 80,
+      "rating": 69.04109589041096
+    },
+    "Gonzaga": {
+      "ratingRank": 35,
+      "rating": 85.03424657534248
+    },
+    "Grambling": {
+      "ratingRank": 291,
+      "rating": 32.32876712328767
+    },
+    "Grand Canyon": {
+      "ratingRank": 278,
+      "rating": 33.27054794520548
+    },
+    "Green Bay": {
+      "ratingRank": 204,
+      "rating": 39.36643835616438
+    },
+    "Hampton": {
+      "ratingRank": 267,
+      "rating": 34.05821917808219
+    },
+    "Harvard": {
+      "ratingRank": 178,
+      "rating": 43.68150684931507
+    },
+    "Hawaii": {
+      "ratingRank": 190,
+      "rating": 41.33561643835617
+    },
+    "High Point": {
+      "ratingRank": 231,
+      "rating": 36.57534246575342
+    },
+    "Hofstra": {
+      "ratingRank": 192,
+      "rating": 41.130136986301366
+    },
+    "Holy Cross": {
+      "ratingRank": 64,
+      "rating": 73.95547945205479
+    },
+    "Houston": {
+      "ratingRank": 31,
+      "rating": 86.72945205479452
+    },
+    "Houston Christian": {
+      "ratingRank": 332,
+      "rating": 29.33219178082192
+    },
+    "Howard": {
+      "ratingRank": 263,
+      "rating": 34.31506849315068
+    },
+    "IU Indy": {
+      "ratingRank": 342,
+      "rating": 28.21917808219178
+    },
+    "Idaho": {
+      "ratingRank": 143,
+      "rating": 50.30821917808218
+    },
+    "Idaho State": {
+      "ratingRank": 211,
+      "rating": 38.47602739726027
+    },
+    "Illinois": {
+      "ratingRank": 29,
+      "rating": 87.63698630136986
+    },
+    "Illinois State": {
+      "ratingRank": 146,
+      "rating": 49.53767123287671
+    },
+    "Incarnate Word": {
+      "ratingRank": 356,
+      "rating": 26.71232876712329
+    },
+    "Indiana": {
+      "ratingRank": 6,
+      "rating": 97.12328767123287
+    },
+    "Indiana State": {
+      "ratingRank": 93,
+      "rating": 64.93150684931507
+    },
+    "Iona": {
+      "ratingRank": 159,
+      "rating": 46.81506849315068
+    },
+    "Iowa": {
+      "ratingRank": 33,
+      "rating": 85.71917808219177
+    },
+    "Iowa State": {
+      "ratingRank": 84,
+      "rating": 68.25342465753425
+    },
+    "Jackson State": {
+      "ratingRank": 250,
+      "rating": 35.13698630136986
+    },
+    "Jacksonville": {
+      "ratingRank": 115,
+      "rating": 56.660958904109584
+    },
+    "Jacksonville State": {
+      "ratingRank": 324,
+      "rating": 30.11986301369863
+    },
+    "James Madison": {
+      "ratingRank": 181,
+      "rating": 43.37328767123288
+    },
+    "Kansas": {
+      "ratingRank": 5,
+      "rating": 98.98972602739725
+    },
+    "Kansas City": {
+      "ratingRank": 337,
+      "rating": 28.86986301369863
+    },
+    "Kansas State": {
+      "ratingRank": 39,
+      "rating": 83.08219178082192
+    },
+    "Kennesaw State": {
+      "ratingRank": 348,
+      "rating": 27.465753424657535
+    },
+    "Kent State": {
+      "ratingRank": 157,
+      "rating": 47.20890410958904
+    },
+    "Kentucky": {
+      "ratingRank": 1,
+      "rating": 99.50342465753424
+    },
+    "LIU": {
+      "ratingRank": 133,
+      "rating": 53.52739726027397
+    },
+    "LSU": {
+      "ratingRank": 34,
+      "rating": 85.46232876712328
+    },
+    "La Salle": {
+      "ratingRank": 45,
+      "rating": 80.77054794520548
+    },
+    "Lafayette": {
+      "ratingRank": 169,
+      "rating": 45.35958904109589
+    },
+    "Lamar": {
+      "ratingRank": 172,
+      "rating": 44.794520547945204
+    },
+    "Le Moyne": {
+      "ratingRank": 355,
+      "rating": 26.72945205479452
+    },
+    "Lehigh": {
+      "ratingRank": 252,
+      "rating": 35.0513698630137
+    },
+    "Liberty": {
+      "ratingRank": 215,
+      "rating": 38.06506849315068
+    },
+    "Lindenwood": {
+      "ratingRank": 352,
+      "rating": 27.106164383561644
+    },
+    "Lipscomb": {
+      "ratingRank": 264,
+      "rating": 34.17808219178082
+    },
+    "Little Rock": {
+      "ratingRank": 196,
+      "rating": 40.3082191780822
+    },
+    "Long Beach State": {
+      "ratingRank": 100,
+      "rating": 63.52739726027397
+    },
+    "Longwood": {
+      "ratingRank": 346,
+      "rating": 27.722602739726028
+    },
+    "Louisiana": {
+      "ratingRank": 104,
+      "rating": 61.147260273972606
+    },
+    "Louisiana Tech": {
+      "ratingRank": 131,
+      "rating": 54.14383561643835
+    },
+    "Louisiana-Monroe": {
+      "ratingRank": 223,
+      "rating": 37.226027397260275
+    },
+    "Louisville": {
+      "ratingRank": 9,
+      "rating": 95.83904109589042
+    },
+    "Loyola Chicago": {
+      "ratingRank": 67,
+      "rating": 72.72260273972603
+    },
+    "Loyola Maryland": {
+      "ratingRank": 275,
+      "rating": 33.42465753424658
+    },
+    "Loyola Marymount": {
+      "ratingRank": 183,
+      "rating": 43.06506849315068
+    },
+    "Maine": {
+      "ratingRank": 283,
+      "rating": 33.082191780821915
+    },
+    "Manhattan": {
+      "ratingRank": 147,
+      "rating": 49.486301369863014
+    },
+    "Marist": {
+      "ratingRank": 276,
+      "rating": 33.35616438356164
+    },
+    "Marquette": {
+      "ratingRank": 20,
+      "rating": 92.3458904109589
+    },
+    "Marshall": {
+      "ratingRank": 136,
+      "rating": 51.81506849315068
+    },
+    "Maryland": {
+      "ratingRank": 24,
+      "rating": 90.6849315068493
+    },
+    "Maryland Eastern Shore": {
+      "ratingRank": 306,
+      "rating": 31.71232876712329
+    },
+    "McNeese": {
+      "ratingRank": 218,
+      "rating": 37.68835616438356
+    },
+    "Memphis": {
+      "ratingRank": 48,
+      "rating": 79.67465753424656
+    },
+    "Mercer": {
+      "ratingRank": 249,
+      "rating": 35.22260273972603
+    },
+    "Mercyhurst": {
+      "ratingRank": 325,
+      "rating": 30.017123287671232
+    },
+    "Merrimack": {
+      "ratingRank": 253,
+      "rating": 35.0513698630137
+    },
+    "Miami (FL)": {
+      "ratingRank": 91,
+      "rating": 66.02739726027397
+    },
+    "Miami (OH)": {
+      "ratingRank": 129,
+      "rating": 54.38356164383561
+    },
+    "Michigan": {
+      "ratingRank": 15,
+      "rating": 93.9041095890411
+    },
+    "Michigan State": {
+      "ratingRank": 14,
+      "rating": 94.67465753424658
+    },
+    "Middle Tennessee": {
+      "ratingRank": 165,
+      "rating": 45.85616438356164
+    },
+    "Milwaukee": {
+      "ratingRank": 230,
+      "rating": 36.72945205479452
+    },
+    "Minnesota": {
+      "ratingRank": 78,
+      "rating": 69.7431506849315
+    },
+    "Mississippi State": {
+      "ratingRank": 69,
+      "rating": 71.69520547945206
+    },
+    "Mississippi Valley State": {
+      "ratingRank": 280,
+      "rating": 33.25342465753425
+    },
+    "Missouri": {
+      "ratingRank": 79,
+      "rating": 69.52054794520548
+    },
+    "Missouri State": {
+      "ratingRank": 186,
+      "rating": 42.26027397260274
+    },
+    "Monmouth": {
+      "ratingRank": 271,
+      "rating": 33.8013698630137
+    },
+    "Montana": {
+      "ratingRank": 144,
+      "rating": 50
+    },
+    "Montana State": {
+      "ratingRank": 148,
+      "rating": 48.93835616438356
+    },
+    "Morehead State": {
+      "ratingRank": 164,
+      "rating": 46.044520547945204
+    },
+    "Morgan State": {
+      "ratingRank": 301,
+      "rating": 32.157534246575345
+    },
+    "Mount St. Mary's": {
+      "ratingRank": 322,
+      "rating": 30.256849315068493
+    },
+    "Murray State": {
+      "ratingRank": 101,
+      "rating": 62.85958904109589
+    },
+    "NC State": {
+      "ratingRank": 17,
+      "rating": 92.56849315068493
+    },
+    "NJIT": {
+      "ratingRank": 340,
+      "rating": 28.544520547945204
+    },
+    "Navy": {
+      "ratingRank": 83,
+      "rating": 68.35616438356165
+    },
+    "Nebraska": {
+      "ratingRank": 130,
+      "rating": 54.31506849315068
+    },
+    "Nevada": {
+      "ratingRank": 110,
+      "rating": 58.81849315068493
+    },
+    "New Hampshire": {
+      "ratingRank": 308,
+      "rating": 31.472602739726028
+    },
+    "New Haven": {
+      "ratingRank": 339,
+      "rating": 28.578767123287673
+    },
+    "New Mexico": {
+      "ratingRank": 97,
+      "rating": 64.43493150684932
+    },
+    "New Mexico State": {
+      "ratingRank": 76,
+      "rating": 70.13698630136986
+    },
+    "New Orleans": {
+      "ratingRank": 184,
+      "rating": 42.97945205479452
+    },
+    "Niagara": {
+      "ratingRank": 107,
+      "rating": 60.27397260273973
+    },
+    "Nicholls": {
+      "ratingRank": 290,
+      "rating": 32.465753424657535
+    },
+    "Norfolk State": {
+      "ratingRank": 241,
+      "rating": 35.821917808219176
+    },
+    "North Alabama": {
+      "ratingRank": 328,
+      "rating": 29.623287671232877
+    },
+    "North Carolina": {
+      "ratingRank": 2,
+      "rating": 99.41780821917806
+    },
+    "North Carolina A&T": {
+      "ratingRank": 235,
+      "rating": 36.31849315068493
+    },
+    "North Carolina Central": {
+      "ratingRank": 298,
+      "rating": 32.24315068493151
+    },
+    "North Dakota": {
+      "ratingRank": 293,
+      "rating": 32.294520547945204
+    },
+    "North Dakota State": {
+      "ratingRank": 226,
+      "rating": 37.00342465753425
+    },
+    "North Florida": {
+      "ratingRank": 334,
+      "rating": 29.160958904109588
+    },
+    "North Texas": {
+      "ratingRank": 201,
+      "rating": 39.554794520547944
+    },
+    "Northeastern": {
+      "ratingRank": 187,
+      "rating": 42.10616438356164
+    },
+    "Northern Arizona": {
+      "ratingRank": 233,
+      "rating": 36.43835616438356
+    },
+    "Northern Colorado": {
+      "ratingRank": 254,
+      "rating": 35.0513698630137
+    },
+    "Northern Illinois": {
+      "ratingRank": 243,
+      "rating": 35.77054794520548
+    },
+    "Northern Iowa": {
+      "ratingRank": 151,
+      "rating": 47.688356164383556
+    },
+    "Northern Kentucky": {
+      "ratingRank": 295,
+      "rating": 32.26027397260274
+    },
+    "Northwestern": {
+      "ratingRank": 188,
+      "rating": 41.79794520547945
+    },
+    "Northwestern State": {
+      "ratingRank": 299,
+      "rating": 32.226027397260275
+    },
+    "Notre Dame": {
+      "ratingRank": 32,
+      "rating": 86.16438356164385
+    },
+    "Oakland": {
+      "ratingRank": 242,
+      "rating": 35.821917808219176
+    },
+    "Ohio": {
+      "ratingRank": 112,
+      "rating": 58.66438356164383
+    },
+    "Ohio State": {
+      "ratingRank": 13,
+      "rating": 95.32534246575342
+    },
+    "Oklahoma": {
+      "ratingRank": 21,
+      "rating": 91.57534246575344
+    },
+    "Oklahoma State": {
+      "ratingRank": 28,
+      "rating": 88.32191780821918
+    },
+    "Old Dominion": {
+      "ratingRank": 170,
+      "rating": 45.136986301369866
+    },
+    "Ole Miss": {
+      "ratingRank": 120,
+      "rating": 55.01712328767123
+    },
+    "Omaha": {
+      "ratingRank": 333,
+      "rating": 29.21232876712329
+    },
+    "Oral Roberts": {
+      "ratingRank": 134,
+      "rating": 52.67123287671233
+    },
+    "Oregon": {
+      "ratingRank": 51,
+      "rating": 79.33219178082192
+    },
+    "Oregon State": {
+      "ratingRank": 59,
+      "rating": 77.0376712328767
+    },
+    "Pacific": {
+      "ratingRank": 153,
+      "rating": 47.56849315068493
+    },
+    "Penn State": {
+      "ratingRank": 106,
+      "rating": 60.70205479452055
+    },
+    "Pennsylvania": {
+      "ratingRank": 57,
+      "rating": 77.46575342465754
+    },
+    "Pepperdine": {
+      "ratingRank": 163,
+      "rating": 46.33561643835617
+    },
+    "Pittsburgh": {
+      "ratingRank": 56,
+      "rating": 77.61986301369863
+    },
+    "Portland": {
+      "ratingRank": 255,
+      "rating": 35
+    },
+    "Portland State": {
+      "ratingRank": 284,
+      "rating": 33.013698630136986
+    },
+    "Prairie View A&M": {
+      "ratingRank": 307,
+      "rating": 31.59246575342466
+    },
+    "Presbyterian": {
+      "ratingRank": 361,
+      "rating": 26.181506849315067
+    },
+    "Princeton": {
+      "ratingRank": 38,
+      "rating": 83.28767123287672
+    },
+    "Providence": {
+      "ratingRank": 68,
+      "rating": 72.32876712328768
+    },
+    "Purdue": {
+      "ratingRank": 11,
+      "rating": 95.4623287671233
+    },
+    "Purdue Fort Wayne": {
+      "ratingRank": 302,
+      "rating": 32.00342465753425
+    },
+    "Queens": {
+      "ratingRank": 313,
+      "rating": 31.147260273972602
+    },
+    "Quinnipiac": {
+      "ratingRank": 274,
+      "rating": 33.458904109589035
+    },
+    "Radford": {
+      "ratingRank": 222,
+      "rating": 37.3458904109589
+    },
+    "Rhode Island": {
+      "ratingRank": 117,
+      "rating": 56.164383561643845
+    },
+    "Rice": {
+      "ratingRank": 152,
+      "rating": 47.58561643835616
+    },
+    "Richmond": {
+      "ratingRank": 145,
+      "rating": 49.84589041095891
+    },
+    "Rider": {
+      "ratingRank": 200,
+      "rating": 39.76027397260274
+    },
+    "Robert Morris": {
+      "ratingRank": 234,
+      "rating": 36.369863013698634
+    },
+    "Rutgers": {
+      "ratingRank": 102,
+      "rating": 62.80821917808219
+    },
+    "SE Louisiana": {
+      "ratingRank": 281,
+      "rating": 33.236301369863014
+    },
+    "SIU Edwardsville": {
+      "ratingRank": 360,
+      "rating": 26.25
+    },
+    "SMU": {
+      "ratingRank": 74,
+      "rating": 70.37671232876713
+    },
+    "Sacramento State": {
+      "ratingRank": 353,
+      "rating": 26.934931506849313
+    },
+    "Sacred Heart": {
+      "ratingRank": 349,
+      "rating": 27.397260273972602
+    },
+    "Saint Francis": {
+      "ratingRank": 273,
+      "rating": 33.45890410958904
+    },
+    "Saint Joseph's": {
+      "ratingRank": 54,
+      "rating": 78.03082191780821
+    },
+    "Saint Louis": {
+      "ratingRank": 108,
+      "rating": 59.31506849315069
+    },
+    "Saint Mary's": {
+      "ratingRank": 122,
+      "rating": 54.93150684931506
+    },
+    "Saint Peter's": {
+      "ratingRank": 191,
+      "rating": 41.215753424657535
+    },
+    "Sam Houston": {
+      "ratingRank": 213,
+      "rating": 38.27054794520548
+    },
+    "Samford": {
+      "ratingRank": 258,
+      "rating": 34.70890410958904
+    },
+    "San Diego": {
+      "ratingRank": 285,
+      "rating": 32.79109589041096
+    },
+    "San Diego State": {
+      "ratingRank": 92,
+      "rating": 64.96575342465754
+    },
+    "San Francisco": {
+      "ratingRank": 30,
+      "rating": 87.27739726027397
+    },
+    "San Jose State": {
+      "ratingRank": 256,
+      "rating": 34.93150684931507
+    },
+    "Santa Clara": {
+      "ratingRank": 87,
+      "rating": 67.61986301369863
+    },
+    "Seattle": {
+      "ratingRank": 96,
+      "rating": 64.79452054794521
+    },
+    "Seton Hall": {
+      "ratingRank": 71,
+      "rating": 71.13013698630138
+    },
+    "Siena": {
+      "ratingRank": 160,
+      "rating": 46.78082191780822
+    },
+    "South Alabama": {
+      "ratingRank": 161,
+      "rating": 46.66095890410959
+    },
+    "South Carolina": {
+      "ratingRank": 86,
+      "rating": 67.8082191780822
+    },
+    "South Carolina State": {
+      "ratingRank": 238,
+      "rating": 35.99315068493151
+    },
+    "South Carolina Upstate": {
+      "ratingRank": 359,
+      "rating": 26.43835616438356
+    },
+    "South Dakota": {
+      "ratingRank": 296,
+      "rating": 32.26027397260274
+    },
+    "South Dakota State": {
+      "ratingRank": 216,
+      "rating": 37.92808219178082
+    },
+    "South Florida": {
+      "ratingRank": 240,
+      "rating": 35.82191780821918
+    },
+    "Southeast Missouri State": {
+      "ratingRank": 326,
+      "rating": 29.777397260273972
+    },
+    "Southern": {
+      "ratingRank": 207,
+      "rating": 39.00684931506849
+    },
+    "Southern Illinois": {
+      "ratingRank": 138,
+      "rating": 51.55821917808219
+    },
+    "Southern Indiana": {
+      "ratingRank": 364,
+      "rating": 25.736301369863014
+    },
+    "Southern Miss": {
+      "ratingRank": 173,
+      "rating": 44.07534246575343
+    },
+    "Southern Utah": {
+      "ratingRank": 315,
+      "rating": 31.095890410958905
+    },
+    "St. Bonaventure": {
+      "ratingRank": 77,
+      "rating": 70.01712328767124
+    },
+    "St. John's": {
+      "ratingRank": 37,
+      "rating": 84.10958904109589
+    },
+    "St. Thomas": {
+      "ratingRank": 314,
+      "rating": 31.147260273972602
+    },
+    "Stanford": {
+      "ratingRank": 46,
+      "rating": 80.73630136986301
+    },
+    "Stephen F. Austin": {
+      "ratingRank": 189,
+      "rating": 41.763698630136986
+    },
+    "Stetson": {
+      "ratingRank": 300,
+      "rating": 32.20890410958904
+    },
+    "Stonehill": {
+      "ratingRank": 362,
+      "rating": 25.941780821917806
+    },
+    "Stony Brook": {
+      "ratingRank": 265,
+      "rating": 34.160958904109584
+    },
+    "Syracuse": {
+      "ratingRank": 19,
+      "rating": 92.4486301369863
+    },
+    "TCU": {
+      "ratingRank": 124,
+      "rating": 54.794520547945204
+    },
+    "Tarleton State": {
+      "ratingRank": 317,
+      "rating": 30.77054794520548
+    },
+    "Temple": {
+      "ratingRank": 43,
+      "rating": 81.76369863013699
+    },
+    "Tennessee": {
+      "ratingRank": 52,
+      "rating": 79.04109589041096
+    },
+    "Tennessee State": {
+      "ratingRank": 286,
+      "rating": 32.79109589041096
+    },
+    "Tennessee Tech": {
+      "ratingRank": 214,
+      "rating": 38.21917808219178
+    },
+    "Texas": {
+      "ratingRank": 18,
+      "rating": 92.56849315068493
+    },
+    "Texas A&M": {
+      "ratingRank": 88,
+      "rating": 67.41438356164385
+    },
+    "Texas A&M-Corpus Christi": {
+      "ratingRank": 279,
+      "rating": 33.27054794520548
+    },
+    "Texas Southern": {
+      "ratingRank": 227,
+      "rating": 36.93493150684931
+    },
+    "Texas State": {
+      "ratingRank": 257,
+      "rating": 34.863013698630134
+    },
+    "Texas Tech": {
+      "ratingRank": 65,
+      "rating": 73.78424657534246
+    },
+    "The Citadel": {
+      "ratingRank": 304,
+      "rating": 31.986301369863014
+    },
+    "Toledo": {
+      "ratingRank": 109,
+      "rating": 59.31506849315068
+    },
+    "Towson": {
+      "ratingRank": 268,
+      "rating": 34.05821917808219
+    },
+    "Troy": {
+      "ratingRank": 248,
+      "rating": 35.273972602739725
+    },
+    "Tulane": {
+      "ratingRank": 185,
+      "rating": 42.31164383561644
+    },
+    "Tulsa": {
+      "ratingRank": 105,
+      "rating": 61.130136986301366
+    },
+    "UAB": {
+      "ratingRank": 128,
+      "rating": 54.400684931506845
+    },
+    "UC Davis": {
+      "ratingRank": 311,
+      "rating": 31.335616438356166
+    },
+    "UC Irvine": {
+      "ratingRank": 205,
+      "rating": 39.349315068493155
+    },
+    "UC Riverside": {
+      "ratingRank": 351,
+      "rating": 27.15753424657534
+    },
+    "UC San Diego": {
+      "ratingRank": 297,
+      "rating": 32.26027397260274
+    },
+    "UC Santa Barbara": {
+      "ratingRank": 199,
+      "rating": 40.06849315068493
+    },
+    "UCF": {
+      "ratingRank": 225,
+      "rating": 37.02054794520548
+    },
+    "UCLA": {
+      "ratingRank": 4,
+      "rating": 99.04109589041096
+    },
+    "UConn": {
+      "ratingRank": 8,
+      "rating": 96.06164383561644
+    },
+    "UIC": {
+      "ratingRank": 289,
+      "rating": 32.602739726027394
+    },
+    "UMBC": {
+      "ratingRank": 303,
+      "rating": 32.00342465753425
+    },
+    "UMass": {
+      "ratingRank": 82,
+      "rating": 68.4931506849315
+    },
+    "UMass Lowell": {
+      "ratingRank": 318,
+      "rating": 30.75342465753425
+    },
+    "UNC Asheville": {
+      "ratingRank": 236,
+      "rating": 36.31849315068493
+    },
+    "UNC Greensboro": {
+      "ratingRank": 244,
+      "rating": 35.582191780821915
+    },
+    "UNC Wilmington": {
+      "ratingRank": 195,
+      "rating": 40.479452054794514
+    },
+    "UNLV": {
+      "ratingRank": 27,
+      "rating": 89.28082191780821
+    },
+    "USC": {
+      "ratingRank": 62,
+      "rating": 74.79452054794521
+    },
+    "UT Arlington": {
+      "ratingRank": 269,
+      "rating": 33.86986301369863
+    },
+    "UT Martin": {
+      "ratingRank": 330,
+      "rating": 29.571917808219176
+    },
+    "UT Rio Grande Valley": {
+      "ratingRank": 262,
+      "rating": 34.50342465753425
+    },
+    "UTEP": {
+      "ratingRank": 73,
+      "rating": 70.44520547945206
+    },
+    "UTSA": {
+      "ratingRank": 282,
+      "rating": 33.150684931506845
+    },
+    "Utah": {
+      "ratingRank": 16,
+      "rating": 92.73972602739725
+    },
+    "Utah State": {
+      "ratingRank": 95,
+      "rating": 64.8458904109589
+    },
+    "Utah Tech": {
+      "ratingRank": 358,
+      "rating": 26.455479452054796
+    },
+    "Utah Valley": {
+      "ratingRank": 224,
+      "rating": 37.15753424657534
+    },
+    "VCU": {
+      "ratingRank": 103,
+      "rating": 62.5513698630137
+    },
+    "VMI": {
+      "ratingRank": 197,
+      "rating": 40.18835616438356
+    },
+    "Valparaiso": {
+      "ratingRank": 166,
+      "rating": 45.667808219178085
+    },
+    "Vanderbilt": {
+      "ratingRank": 89,
+      "rating": 66.95205479452055
+    },
+    "Vermont": {
+      "ratingRank": 175,
+      "rating": 43.81849315068493
+    },
+    "Villanova": {
+      "ratingRank": 12,
+      "rating": 95.41095890410958
+    },
+    "Virginia": {
+      "ratingRank": 25,
+      "rating": 90.59931506849315
+    },
+    "Virginia Tech": {
+      "ratingRank": 119,
+      "rating": 55.01712328767124
+    },
+    "Wagner": {
+      "ratingRank": 245,
+      "rating": 35.53082191780822
+    },
+    "Wake Forest": {
+      "ratingRank": 49,
+      "rating": 79.46917808219177
+    },
+    "Washington": {
+      "ratingRank": 53,
+      "rating": 78.08219178082192
+    },
+    "Washington State": {
+      "ratingRank": 113,
+      "rating": 57.636986301369866
+    },
+    "Weber State": {
+      "ratingRank": 127,
+      "rating": 54.486301369863014
+    },
+    "West Georgia": {
+      "ratingRank": 363,
+      "rating": 25.839041095890412
+    },
+    "West Virginia": {
+      "ratingRank": 40,
+      "rating": 82.92808219178082
+    },
+    "Western Carolina": {
+      "ratingRank": 292,
+      "rating": 32.32876712328767
+    },
+    "Western Illinois": {
+      "ratingRank": 320,
+      "rating": 30.428082191780824
+    },
+    "Western Kentucky": {
+      "ratingRank": 60,
+      "rating": 76.13013698630137
+    },
+    "Western Michigan": {
+      "ratingRank": 135,
+      "rating": 51.96917808219178
+    },
+    "Wichita State": {
+      "ratingRank": 58,
+      "rating": 77.17465753424658
+    },
+    "William & Mary": {
+      "ratingRank": 259,
+      "rating": 34.6917808219178
+    },
+    "Winthrop": {
+      "ratingRank": 177,
+      "rating": 43.715753424657535
+    },
+    "Wisconsin": {
+      "ratingRank": 26,
+      "rating": 90.54794520547945
+    },
+    "Wofford": {
+      "ratingRank": 217,
+      "rating": 37.85958904109589
+    },
+    "Wright State": {
+      "ratingRank": 229,
+      "rating": 36.78082191780822
+    },
+    "Wyoming": {
+      "ratingRank": 63,
+      "rating": 74.21232876712328
+    },
+    "Xavier": {
+      "ratingRank": 66,
+      "rating": 73.75
+    },
+    "Yale": {
+      "ratingRank": 155,
+      "rating": 47.48287671232877
+    },
+    "Youngstown State": {
+      "ratingRank": 329,
+      "rating": 29.589041095890412
+    }
   }
 }

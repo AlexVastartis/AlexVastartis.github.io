@@ -45,15 +45,28 @@ mapping (`nflDraftPicks` = Sweet 16s, `firstRoundPicks` = Final Fours, …).
 | AP rank per poll week | 2016-17 → 2021-22 | ESPN game JSON ([sportsdataverse/hoopR-mbb-raw](https://github.com/sportsdataverse/hoopR-mbb-raw)) → `archive/espn_ranks_*.csv` |
 | AP rank per poll week | 2022-23 → 2025-26 | the ESPN schedule files' rank columns |
 | NCAA vacations | — | hand-curated, `_staging_vacated.csv` |
-| Consensus 1st-team All-Americans, players of the year | 1949-50 → 2024-25 | **hand-compiled from memory — unverified** (see below) |
+| Consensus 1st-team All-Americans | 1905 → 2021-22 | NCAA "Men's Basketball Award Winners" record book, Division I Consensus All-America Selections (Aug 2022 edition) |
+| Consensus 1st-team All-Americans | 2022-23 → 2024-25 | **hand-compiled from memory — unverified** (no record-book edition covering these seasons yet) |
+| Players of the year | 1949-50 → 2024-25 | **hand-compiled from memory — unverified** (see below) |
 
 ### Known gaps / to verify
 
-- **All-Americans and players of the year are unverified.** sports-reference.com, ncaa.org
-  and wikipedia.org were all blocked from the build environment, so both lists were typed
-  from memory of the NCAA record book and are marked `source=memory-unverified`. Expect a
-  handful of wrong or missing names. Check them against the NCAA record book, add
-  2025-26, and optionally extend before 1950.
+- **Consensus All-Americans are now real, 1905–2021-22.** Re-sourced from the NCAA record
+  book's own "Division I Consensus All-America Selections" list (a user-supplied PDF, an
+  Aug 2022 edition covering through the 2021-22 season) — replacing the hand-typed guesses
+  for every one of those seasons, and adding 1905–1949 (which the guessed list never had).
+  Every school's season-by-season total was checked against the book's own "By School"
+  summary counts and matches exactly. **2022-23 → 2024-25 are still `memory-unverified`**
+  (no edition covering them has turned up yet) — get a current one and re-run the same
+  merge, or verify those three seasons by hand.
+- **Players of the year are still unverified**, same caveat as before: typed from memory,
+  `source=memory-unverified`, not yet checked against a record book.
+- **There is no "unanimous All-American" for basketball in the NCAA record book** — checked
+  two editions (2012 and 2022) and neither marks a selection unanimous the way the football
+  book does with `(*)`; the book tracks only Consensus (First Team). `unanimousAA` is
+  filled by `_staging_player_of_year.csv` instead (see the table above) — a placeholder,
+  not a verified "unanimous" figure. If a real per-selector breakdown ever turns up, that's
+  the source to switch to.
 - **Vacated results** (`_staging_vacated.csv`) cover every vacated Final Four and the big
   season-wide cases. Some small tournament-only vacations are probably missing, and
   Syracuse's 101 wins are split across seasons approximately.
